@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            QATAR AIRLINE <img src="./assets/qatar.svg" alt="">
+        </div>
+        <div class="nav">
+            <a href="#">Explore</a>
+            <a href="#">Book</a>
+            <a href="#">Experience</a>
+            <a href="#">Privilege Club</a>
+        </div>
+        <div class="right-nav">
+            <span>Help</span>
+            <i class="fas fa-search"></i>
+            <span><img src="./assets/asset 0.png" alt="" class="flag-img"> EN</span>
+            <span><i class="fas fa-user"></i> Log in | Sign up</span>
+        </div>
+    </div>
+
+    <div class="hero1">
+        <div class="hero-content">
+            <h1>Book early and save</h1>
+            <button class="save-btn">Save up to 25%</button>
+        </div>
+    </div>
+
+    <div class="booking-container">
+        <div class="tabs">
+            <div class="tab active" onclick="showTab(0)">
+                <i class="fas fa-plane"></i>
+                Book a flight
+            </div>
+            <div class="tab" onclick="showTab(1)">
+                <i class="fas fa-suitcase"></i>
+                Stopover / Packages
+            </div>
+            <div class="tab" onclick="showTab(2)">
+                <i class="fas fa-calendar-check"></i>
+                Manage / Check in
+            </div>
+            <div class="tab" onclick="showTab(3)">
+                <i class="fas fa-clock"></i>
+                Flight status
+            </div>
+        </div>
+
+        <div class="content-section active" id="section0">
+
+        <div class="trip-type">
+            <label class="radio-option">
+                <input type="radio" name="tripType" checked>
+                <span>Return</span>
+            </label>
+            <label class="radio-option">
+                <input type="radio" name="tripType">
+                <span>One way</span>
+            </label>
+            <label class="radio-option">
+                <input type="radio" name="tripType">
+                <span>Multi-city</span>
+            </label>
+        </div>
+
+        <div class="form-grid">
+            <div class="form-field">
+                <label>From</label>
+                <input type="text" placeholder="From">
+            </div>
+            
+            <div class="swap-icon">
+                <i class="fas fa-exchange-alt"></i>
+            </div>
+            
+            <div class="form-field">
+                <label>To</label>
+                <input type="text" placeholder="To">
+            </div>
+            
+            <div class="form-field">
+                <label>Departure</label>
+                <input type="text" value="22 Dec 2025">
+            </div>
+            
+            <div class="form-field">
+                <label>Return</label>
+                <input type="text" value="29 Dec 2025">
+            </div>
+            
+            <div class="form-field">
+                <label>Passengers / Class</label>
+                <select>
+                    <option>1 Passenger Economy</option>
+                    <option>2 Passengers Economy</option>
+                    <option>1 Passenger Business</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="checkbox-row">
+            <label class="checkbox-option">
+                <input type="checkbox">
+                <span>Book using Avios</span>
+            </label>
+            
+            <a href="#" class="promo-link">
+                <i class="fas fa-plus"></i> Add promo code
+            </a>
+            
+            <button class="search-btn">Search flights</button>
+        </div>
+        </div>
+    </div>
+
+    <div class="trip-planning">
+        <h2>Start planning your next trip</h2>
+        <p>Thinking of travelling somewhere soon? Here are some options to help you get started.</p>
+        
+        <div class="cards-container">
+            <div class="card">
+                <img src="./assets/h2-student-club-refresh-travelling-man.jpg" alt="Book online" class="card-image">
+                <div class="card-content">
+                    <h3>Book online and save more</h3>
+                    <p>Save up to 14%*</p>
+                    <a href="#" class="card-link">
+                        Book now <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/m-h-f1-v2.jpg" alt="Desert castle" class="card-image">
+                <div class="card-content">
+                    <h3>Fly to Hail with the World's Best Airline</h3>
+                    <p>Fares starting from PKR 89,601*</p>
+                    <a href="#" class="card-link">
+                        Book now <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/m-h-multi-destinations-isc.jpg" alt="Formula 1" class="card-image">
+                <div class="card-content">
+                    <h3>Feel the thrill</h3>
+                    <p>Formula 1® races</p>
+                    <a href="#" class="card-link">
+                        Book a flight <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/h2-hail-saudi-arabia.jpg" alt="Student Club" class="card-image">
+                <div class="card-content">
+                    <h3>Aim for the skies with Student Club</h3>
+                    <p></p>
+                    <a href="#" class="card-link">
+                        Join now <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+    
+<br><br>
+     <div class="container">
+        <div class="header1">
+            <h1>Our latest flight deals</h1>
+            <div class="from-selector">
+                <span>From</span>
+                <div class="input-wrapper">
+                    <input type="text" value="Karachi KHI" id="cityInput">
+                    <button class="edit-btn">
+                       
+                    </button>
+                </div>
+            </div>
+        </div>
+
+      
+        <div class="cards-grid">
+           
+            <div class="card" style="animation-delay: 0ms">
+                <div class="image-placeholder">
+                   <img src="./assets/rendition.733.425 (2).jpg" alt="">
+                </div>
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <h3>Abuja</h3>
+                    <p class="dates">03 Mar 2026 - 29 Mar 2026</p>
+                    <p class="price">
+                        <span>Economy from </span>
+                        <span class="amount">PKR 333680</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="card" style="animation-delay: 150ms">
+                <div class="image-placeholder">
+                   <img src="./assets/asset 5.jpeg" alt="">
+                </div>
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <h3>Algiers</h3>
+                    <p class="dates">01 Mar 2026 - 29 Mar 2026</p>
+                    <p class="price">
+                        <span>Economy from </span>
+                        <span class="amount">PKR 268466</span>
+                    </p>
+                </div>
+            </div>
+
+            
+            <div class="card" style="animation-delay: 300ms">
+                <div class="image-placeholder">
+                   <img src="./assets/rendition.733.425 (1).jpg" alt="">
+                </div>
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <h3>Bahrain</h3>
+                    <p class="dates">15 Feb 2026 - 17 Feb 2026</p>
+                    <p class="price">
+                        <span>Economy from </span>
+                        <span class="amount">PKR 99588</span>
+                    </p>
+                </div>
+            </div>
+
+       
+            <div class="card" style="animation-delay: 450ms">
+                <div class="image-placeholder">
+                    <img src="./assets/rendition.733.425.jpg" alt="">
+                </div>
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <h3>Belgrade</h3>
+                    <p class="dates">15 Feb 2026 - 01 Mar 2026</p>
+                    <p class="price">
+                        <span>Economy from </span>
+                        <span class="amount">PKR 182388</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="button-container">
+            <button class="view-more-btn">View more fares</button>
+        </div>
+    </div>
+
+    
+    <header class="navbar">
+    <div class="logo">Privilege Club</div>
+    <nav>
+        <a class="active" href="#">Privilege Club</a>
+        <a href="#">Our partners</a>
+        <a href="#">Stopover Packages</a>
+        <a href="#">Student Club</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-overlay">
+        <h2>Join Privilege Club</h2>
+        <p>
+            Earn Avios and use them towards shopping at Qatar Duty Free,
+            flights, upgrades, extra baggage, and more exclusive benefits
+        </p>
+        <button>Join now</button>
+    </div>
+</section>
+
+<section class="subscribe-section">
+    <div class="subscribe-card">
+        <div class="subscribe-text">
+            <h2>Never miss an offer</h2>
+            <p>Subscribe and be the first to receive our exclusive offers.</p>
+
+            <div class="form-row">
+                <input type="email" placeholder="Email address">
+                <input type="text" placeholder="Preferred city of departure">
+            </div>
+
+            <label class="checkbox">
+                <input type="checkbox">
+                I'd like to receive offers and news from Qatar Airways. I understand
+                the Privacy Notice and acknowledge that I can unsubscribe anytime.
+            </label>
+
+            <button class="subscribe-btn">Subscribe</button>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+
+  <div class="footer-top">
+    <div class="footer-col">
+      <h4>Qatar Airways</h4>
+      <a href="#">About us</a>
+      <a href="#">Careers</a>
+      <a href="#">Press releases</a>
+      <a href="#">Sponsorship</a>
+      <a href="#">Al Darb Qatarisation</a>
+      <a href="#">Annual reports</a>
+      <a href="#">Environmental sustainability</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Group companies</h4>
+      <a href="#">Hamad International Airport</a>
+      <a href="#">Qatar Executive</a>
+      <a href="#">Qatar Duty Free</a>
+      <a href="#">Qatar Airways Cargo</a>
+      <a href="#">Internal Media Services</a>
+      <a href="#">Design Organisation</a>
+      <a href="#">Group companies</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Business solutions</h4>
+      <a href="#">Corporate travel</a>
+      <a href="#">Beyond Business</a>
+      <a href="#">QMICE meetings and events</a>
+      <a href="#">Advertise with us</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Business partners</h4>
+      <a href="#">Affiliate marketing</a>
+      <a href="#">e-Procurement and Supplier Registration</a>
+      <a href="#">Trade partners</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Help</h4>
+      <a href="#">Contact us</a>
+      <a href="#">Browse FAQs</a>
+      <a href="#">Travel alerts</a>
+    </div>
+
+    <div class="footer-col social-col">
+      <h4>Let’s stay connected</h4>
+      <div class="social-icons">
+        <span><img src="./assets/facebook-gray.svg" alt=""></span>
+        <span><img src="./assets/twitter-new-gray.svg" alt=""></span>
+        <span><img src="./assets/linkedin-gray.svg" alt=""></span>
+        <span><img src="./assets/youtube-gray.svg" alt=""></span>
+        <span><img src="./assets/instagram-gray.svg" alt=""></span>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="footer-awards">
+    <div class="award">World’s Best Airline</div>
+    <div class="award">World’s Best Business Class</div>
+    <div class="award">World’s Best Business Class Lounge</div>
+    <div class="award">Best Airline in the Middle East</div>
+  </div>
+
+
+  <div class="footer-bottom">
+    <div class="links">
+      <a href="#">Cookie policy</a>
+      <a href="#">Legal</a>
+      <a href="#">Privacy</a>
+      <a href="#">Accessibility</a>
+      <a href="#">Combating human trafficking</a>
+      <a href="#">Sitemap</a>
+      <a href="#">Cookie Consent</a>
+    </div>
+    <div class="copyright">
+      © Qatar Airways. All rights reserved
+    </div>
+  </div>
+
+</footer>
+
+</body>
+<script src="./app.js"></script>
+</html>
